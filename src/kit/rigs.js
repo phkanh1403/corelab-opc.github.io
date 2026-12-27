@@ -14,7 +14,6 @@ import {
   hangingLoad,
   kitBox,
   materials,
-  measuringStrip,
   needle,
   PIN_FLUSH,
   plasticRuler,
@@ -224,9 +223,9 @@ export function forcesRig() {
   const load = hangingLoad(8);
   loadHolder.add(load);
   const toolHolder = a.piece(4);
-  const strips = [measuringStrip(), measuringStrip()];
+  const ruler = plasticRuler(); // The kit has one, so it is shown on band 1; band 2 is measured the same way.
   const arc = protractor();
-  toolHolder.add(...strips, arc);
+  toolHolder.add(ruler, arc);
   let current;
   const target = {};
   const state = {};
@@ -248,9 +247,11 @@ export function forcesRig() {
     at.forEach((p, i) => {
       pins[i].position.set(p.x, p.y, PIN_FLUSH);
       bands[i].place(p, knot);
-      strips[i].position.set(p.x, p.y, 0.08 + i * 0.04);
-      strips[i].rotation.z = Math.atan2(knot.y - p.y, knot.x - p.x);
     });
+    // Mark 0 is level with the centre of the pin and the edge runs beside the band.
+    ruler.rotation.z = Math.atan2(knot.y - at[0].y, knot.x - at[0].x);
+    ruler.position.set(at[0].x, at[0].y, 0.09);
+    ruler.translateX(10).translateY(-0.25);
     arc.position.set(knot.x, knot.y, 0.2);
     load.position.set(knot.x, knot.y - 0.2, FRONT);
     load.userData.setNuts(8);
@@ -296,7 +297,7 @@ export function forcesRig() {
       {
         text: 'Vòng 1',
         at: () => [current.x / 2 - current.spread / 2, top + current.y / 2, 1],
-        offset: [-78, 6],
+        offset: [-120, 34],
         stage: 2,
         when: () => !state.calibrate,
       },

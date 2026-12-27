@@ -439,33 +439,6 @@ export function plasticRuler() {
   plane(group, face, 21, 2.6, 0, -1.3, 0.08, 0);
   return group;
 }
-/** Paper measuring strip; the hole at 0 is the origin and the strip runs towards +x. */
-export function measuringStrip() {
-  const texture = canvasTexture(1330, 170, (c) => {
-    c.fillStyle = '#fff';
-    c.fillRect(0, 0, 1330, 170);
-    c.strokeStyle = c.fillStyle = '#111';
-    c.lineWidth = 5;
-    c.strokeRect(3, 3, 1324, 164);
-    c.beginPath();
-    c.arc(70, 85, 26, 0, 7);
-    c.stroke();
-    c.font = '700 44px "Montserrat Variable", Montserrat, sans-serif';
-    c.textAlign = 'center';
-    for (let i = 0; i <= 120; i++) {
-      c.lineWidth = i % 10 ? 2 : 4;
-      c.beginPath();
-      c.moveTo(70 + i * 10, 3);
-      c.lineTo(70 + i * 10, i % 10 ? (i % 5 ? 22 : 34) : 50);
-      if (i) c.stroke();
-      if (i && i % 10 === 0) c.fillText(String(i / 10), 70 + i * 10, 110);
-    }
-  });
-  const material = new THREE.MeshStandardMaterial({ map: texture, roughness: 0.8, side: THREE.DoubleSide });
-  const mesh = new THREE.Mesh(new THREE.PlaneGeometry(13.3, 1.7).translate(5.95, 0, 0), material);
-  mesh.receiveShadow = true;
-  return mesh;
-}
 export function protractor(radius = 3.4) {
   const size = 1024;
   const texture = canvasTexture(size, size / 2, (c) => {
@@ -646,10 +619,6 @@ function fillTools(group) {
   }
   for (const q of [0, 1]) add(group, box(3.8, 0.12, 2), standard(q ? '#e9edf3' : '#2b2f38'), -1.3, 0.2 + q * 0.3, 6.8);
   for (const q of [0, 1]) {
-    const strip = measuringStrip();
-    strip.rotation.x = -Math.PI / 2;
-    strip.position.set(1.8, 0.06, 5.1 + q * 1.9);
-    group.add(strip);
     const pointer = needle();
     pointer.rotation.x = -Math.PI / 2;
     pointer.position.set(5 + q * 2, 0.05, 8.6);

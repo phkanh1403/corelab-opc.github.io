@@ -1,5 +1,5 @@
 // A school laboratory drawn in line, sized so that it stands exactly where the open kit box will be.
-// Benches sit on the two carts, the cabinet on the hub, the front tables on the bags and the strips.
+// Benches sit on the two carts, the cabinet on the hub, the front tables on the bags and the base board.
 // Everything is drawn with a pen: lines that grow, and faces that only hide what is behind them.
 import { THREE } from './parts.js';
 import { clamp, ease } from './stage.js';

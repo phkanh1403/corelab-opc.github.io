@@ -55,7 +55,7 @@ All links were opened on 24 December 2026.
 Limits to respect when editing:
 
 - The figures cover **minimum teaching equipment in all subjects**, not physics equipment, and not the share of pupils without a lab. The page no longer says so, at the owner's request (27 December 2026).
-- **50.63% is doubtful as a 2024–2025 figure.** The press quoted the same number in August 2024 for the 2023–2024 year, with other values for each level. The page shows it as a secondary bar and links to that article; the owner removed the sentence that explained it on 27 December 2026. Do not use it as a headline or to show a trend.
+- **50.63% is doubtful as a 2024–2025 figure.** The press quoted the same number in August 2024 for the 2023–2024 year, with other values for each level. The page shows it as a secondary bar only; on 27 December 2026 the owner removed the sentence that explained it, then the link to that article (Pháp Luật TP.HCM, 19 August 2024). Do not use it as a headline or to show a trend.
 - The articles describe the wider situation. None of them is about CoreLab. The owner removed the paragraph that said so on 27 December 2026; never suggest otherwise.
 - Headlines are quoted word for word; summaries are ours.
 - VOV reports 58.9% for upper secondary in an earlier period. Its screenshot shows that figure, so the summary says that it cannot be compared with 38.73%.

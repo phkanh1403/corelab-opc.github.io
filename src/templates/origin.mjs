@@ -71,7 +71,6 @@ const data = `
   <h3>Cùng báo cáo, theo từng cấp học</h3>
   <dl>${[...report.levels, ['Trung bình cả nước', report.average]].map(([name, value], i) => `<div${name === 'THPT' ? ' class="here"' : i === 4 ? ' class="all"' : ''}><dt>${name}</dt><dd><i style="--v:${value}" aria-hidden="true"></i><b>${percent(value)}%</b></dd></div>`).join('')}</dl>
   <div class="o-axis" aria-hidden="true">${[0, 25, 50, 75, 100].map((v) => `<span style="--v:${v}">${v}</span>`).join('')}</div>
-  <p class="fine">${out(report.averageBefore, 'Xem bài đối chiếu', 'Pháp Luật TP.HCM, 19/8/2024')}</p>
  </div>
  <div class="o-source"><p><b>Nguồn.</b> ${report.publisher}, <cite>${report.title}</cite>, ngày ${day(report.date)}, ${report.where}. ${out(report.url, 'Mở báo cáo gốc', 'PDF, trang 33')}</p></div>
 </section>`;

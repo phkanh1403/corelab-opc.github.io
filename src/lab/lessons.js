@@ -223,7 +223,7 @@ export const lessons = [
     source: 'SGK tr. 86, mở đầu Bài 22',
     equipment: [
       'Hộp kit dựng đứng',
-      '2 vòng thun tròn để nguyên, 2 dải đo',
+      '2 vòng thun tròn để nguyên, thước nhựa 20 cm',
       '2 đinh ghim, 1 móc bẻ từ kẹp giấy',
       '8 đai ốc, thước đo độ',
     ],
@@ -239,16 +239,16 @@ export const lessons = [
     },
     assembly: [
       ['Dựng hộp trên cạnh dài', 'Quay mặt đáy có tờ kẻ vạch về phía bạn, kê cho hộp đứng thẳng.'],
-      [
-        'Ghim hai đinh',
-        'Ghim xuyên qua lỗ dải đo, ấn sát vào mặt hộp. Hai đinh cao bằng nhau, mỗi đinh cách đường giữa 5 cm.',
-      ],
+      ['Ghim hai đinh', 'Ấn đinh sát vào mặt hộp. Hai đinh cao bằng nhau, mỗi đinh cách đường giữa 5 cm.'],
       [
         'Treo hai vòng thun',
         'Để nguyên vòng, không cắt. Mỗi vòng treo vào một đinh, đầu dưới của hai vòng móc chung vào một móc.',
       ],
       ['Treo 8 đai ốc', 'Chỗ hai vòng gặp nhau là nút O. Đợi nút O đứng yên.'],
-      ['Đặt dải đo và thước đo độ', 'Xoay dải đo nằm dọc từng vòng, đặt tâm thước đo độ tại O.'],
+      [
+        'Đặt thước nhựa và thước đo độ',
+        'Đo từng vòng một: đặt thước nhựa dọc theo vòng, số 0 ngang tâm đinh. Đặt tâm thước đo độ tại O.',
+      ],
     ],
     calibration: true,
     initial: { spread: 5, drop: 0, tools: true },
@@ -288,7 +288,7 @@ export const lessons = [
     reads: [
       {
         key: 'l1',
-        label: 'Đọc ℓ của vòng 1 trên dải đo',
+        label: 'Đọc ℓ của vòng 1 trên thước nhựa',
         actual: (s) => concurrent(s).lengths[0],
         max: 12,
         decimals: 2,
@@ -298,7 +298,7 @@ export const lessons = [
       },
       {
         key: 'l2',
-        label: 'Đọc ℓ của vòng 2 trên dải đo',
+        label: 'Đọc ℓ của vòng 2 trên thước nhựa',
         actual: (s) => concurrent(s).lengths[1],
         max: 12,
         decimals: 2,

@@ -43,16 +43,13 @@ const kitStory = `
     <dl class="counts"><div><dt>xe lăn bìa carton</dt><dd>2</dd></div><div><dt>đai ốc M8</dt><dd>10</dd></div><div><dt>dây thun</dt><dd>6</dd></div><div><dt>đinh ghim</dt><dd>6</dd></div><div><dt>kẹp giấy</dt><dd>4</dd></div><div><dt>thước nhựa 20 cm</dt><dd>1</dd></div><div><dt>tâm quay từ nắp chai</dt><dd>1</dd></div></dl>`,
     {
       cls: 'right',
-      image: still(
-        'kit-inside',
-        'Bên trong hộp: hai xe lăn, tâm quay, que, bút lông, túi B, túi C, thước nhựa và dải đo',
-      ),
+      image: still('kit-inside', 'Bên trong hộp: hai xe lăn, tâm quay, que, bút lông, túi B, túi C và thước nhựa'),
     },
   )}
   ${chapter(
     3,
-    `<h2>Được tạo từ những vật dụng tái chế.</h2>
-    <p>Vỏ hộp và xe lăn làm từ bìa carton, tâm quay làm từ nắp chai, bút lông cũ được dùng lại. Tất cả xếp vừa một hộp cao 5 cm.</p>`,
+    `<h2>Có cả đồ tái chế.</h2>
+    <p>Xe lăn và tâm quay làm từ bìa carton thừa, nắp chai và ống hút. Nhiều món khác được mua mới. Tất cả xếp vừa một hộp cao 5 cm.</p>`,
     { image: still('kit-layers', 'Ba lớp của hộp kit tách rời: tấm nền, dụng cụ, sổ tay') },
   )}
   ${chapter(

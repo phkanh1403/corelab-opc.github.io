@@ -1,4 +1,5 @@
 import { backend } from '../lib/supabase.js';
+import { plain } from '../lib/plain.js';
 const root = document.getElementById('cl-public-board');
 if (root) {
   const el = (id) => document.getElementById('cl-live-' + id);
@@ -8,8 +9,8 @@ if (root) {
   let period = 'month', recent = [], generation = 0, loaded = false;
   const esc = (tag, text, cls) => { const node = document.createElement(tag); node.textContent = text; if(cls) node.className=cls; return node; };
   function renderRecent() {
-    const query = el('search').value.trim().toLocaleLowerCase('vi-VN');
-    const rows = recent.filter(x => x.name.toLocaleLowerCase('vi-VN').includes(query));
+    const query = plain(el('search').value.trim());
+    const rows = recent.filter(x => plain(x.name).includes(query));
     el('rows').replaceChildren(...rows.map(item => {
       const tr = document.createElement('tr'); tr.append(esc('td',item.name),esc('td',date.format(new Date(item.confirmed_at))),esc('td',money(item.amount))); return tr;
     }));

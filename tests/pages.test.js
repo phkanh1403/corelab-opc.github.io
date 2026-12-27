@@ -5,6 +5,7 @@ import { format } from 'prettier';
 import pages from '../src/templates/pages.mjs';
 import { lessons } from '../src/lab/lessons.js';
 import { images } from '../src/templates/images.mjs';
+import { plain } from '../src/lib/plain.js';
 
 test('committed HTML in web/ matches the templates', async () => {
   for (const [name, content] of Object.entries(pages)) {
@@ -29,4 +30,9 @@ test('experiment links open a lesson that exists', () => {
 test('pages avoid characters that Montserrat cannot draw', () => {
   for (const [name, content] of Object.entries(pages))
     assert.doesNotMatch(content.replace(/<svg[\s\S]*?<\/svg>/g, ''), /[←-⇿₀-₉✓✔]/u, name);
+});
+
+test('donor search ignores Vietnamese marks and case', () => {
+  assert.ok(plain('Huy Phạm').includes(plain('pham')));
+  assert.equal(plain('ĐẶNG Thị Hường'), 'dang thi huong');
 });

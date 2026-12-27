@@ -902,7 +902,7 @@ export async function initLab() {
           note.textContent =
             tries < 2
               ? 'Chưa khớp. Kiểm tra lại đơn vị và phép tính.'
-              : `Kết quả là ${number(value, check.digits)} ${check.unit}. Xem lại phép tính rồi bấm Kiểm tra lần nữa.`;
+              : `Kết quả là ${number(value, check.digits)}${check.unit && ' ' + check.unit}. Xem lại phép tính rồi bấm Kiểm tra lần nữa.`;
           if (tries >= 2) input.value = number(value, check.digits);
           input.focus();
         },

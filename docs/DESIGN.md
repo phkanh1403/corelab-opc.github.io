@@ -75,7 +75,7 @@ The box is the only subject from first to last. One warm light from the upper le
 | 0    | Say what it is in five seconds      | Closed box, right, three-quarter view | Phòng thí nghiệm nằm trong một chiếc hộp. | Lid opens                                 | Two buttons                             |
 | 1    | Show that it is a course, not a toy | Higher view into the box              | Mở nắp là thấy sổ tay.                    | Handbook slides to the front              | Scroll                                  |
 | 2    | Show that every part is ordinary    | Nearly from above, box moves left     | Toàn đồ dùng quen thuộc.                  | Handbook returns, layers rise             | Labels                                  |
-| 3    | Show what it is made of             | Lower, exploded into three layers     | Được tạo từ những vật dụng tái chế.       | Contents leave, lid closes, box stands up | Labels                                  |
+| 3    | Show what it is made of             | Lower, exploded into three layers     | Có cả đồ tái chế.                         | Contents leave, lid closes, box stands up | Labels                                  |
 | 4    | The idea of the page                | Level with the printed board          | Dựng hộp lên là có bảng đo.               | A pin lands on point C                    | Dimensions                              |
 | 5    | Six reasons to use it               | One view per experiment               | Một hộp, sáu thí nghiệm.                  | Parts of one experiment replace the last  | Choose or scroll; each opens its lesson |
 

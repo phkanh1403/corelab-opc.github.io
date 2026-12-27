@@ -15,8 +15,6 @@ export const report = {
     ['THPT', 38.73],
   ],
   average: 50.63,
-  // The press already quoted 50.63% for the 2023-2024 school year, with other figures for each level.
-  averageBefore: 'https://tuoitre.vn/plo/bo-gddt-trung-binh-moi-lop-tieu-hoc-co-316-hoc-sinh-post805891.html',
 };
 
 /** `title` is the original headline, word for word. `summary` is ours. */
